@@ -1,0 +1,9 @@
+executable            = run_journal.sh
+output                = $ENV(HOME)/condor/journal_out.$(ClusterId)
+error                 = $ENV(HOME)/condor/journal_err.$(ClusterId)
+log                   = $ENV(HOME)/condor/journal_log.$(ClusterId)
+request_cpus          = 2
+request_memory        = 6GB
++JobFlavour           = "workday"
+MY.SendCredential     = True
+queue

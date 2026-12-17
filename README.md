@@ -1,6 +1,8 @@
-# DG-NPOR
+# NPOR
 
-Predictive orbital representations for **b-jet versus light-jet classification** using ATLAS JetSet simulation data.
+Neural predictive orbital representation (NPOR) for **b-jet versus light-jet classification** using ATLAS JetSet simulation data. The repository was called DG-NPOR until December 2026; the code directory keeps that name.
+
+**Journal article.** The experiments, result tables and scripts behind the numbers and figures of *NPOR: a jet flavour tagger that explains its decision in graph spectral coordinates* (submitted to Computer Physics Communications) are in [`journal/`](journal/README.md).
 
 This repository contains the DG-NPOR source code, a physics-constrained learned geometry, derivative-gated orbital selection, a positive semidefinite (PSD) measurement readout, and scripts for evaluating a saved model against a local ParticleNet adaptation and the GN2v01/DL1dv01 reference scores supplied with JetSet.
 
@@ -23,7 +25,7 @@ Keep this directory structure intact: the entry points resolve the bundled sourc
 
 ## Installation
 
-Use Python 3.10 or newer. From the repository root:
+Use Python 3.10 or newer. From the `DG-NPOR` directory:
 
 ```bash
 python -m venv .venv
@@ -43,7 +45,7 @@ The requirements specify compatible version ranges, not a fully pinned reproduct
 
 The evaluation uses the ATLAS JetSet `mc-flavtag-ttbar-small.h5` file. Dataset download details are in `engines/dg_npor/download_atlas_jetset.py` and `engines/dg_npor/src/por_hep/atlas_jetset.py`.
 
-The repository contains source code and trained weights for 500k jet events; the dataset, prediction tables and final experimental outputs are not bundled.
+The dataset is not bundled. Trained models are not stored in the code directory; for the models used in the journal article see [`journal/README.md`](journal/README.md).
 
 To evaluate an existing DG-NPOR experiment, retain at least these files together in its model directory:
 
@@ -60,7 +62,7 @@ The evaluator checks model/source identity, dataset identity, split roles and pr
 
 ## Evaluate saved models
 
-Run from the repository root, replacing the example absolute paths with the actual locations:
+Run from the `DG-NPOR` directory, replacing the example absolute paths with the actual locations:
 
 ```bash
 python run_paper.py \
@@ -110,3 +112,10 @@ python -m pip install -r requirements_training.txt pytest
 python -m pytest verification/test_paper.py -q
 ```
 
+## License
+
+NPOR is released under the [MIT License](LICENSE).
+
+## Citation
+
+If you use NPOR, please cite the software through its Zenodo record and the journal article. The metadata are in [`CITATION.cff`](CITATION.cff); GitHub shows them under "Cite this repository".

@@ -1,0 +1,50 @@
+{
+  "hermite_K1": {
+    "scale": 4.089971225988119,
+    "oracle_r": 1.0,
+    "component_variances": [
+      16.737
+    ]
+  },
+  "hermite_K2": {
+    "scale": 3.245442822296172,
+    "oracle_r": 1.9999949142114626,
+    "component_variances": [
+      10.539,
+      10.505
+    ]
+  },
+  "hermite_K3": {
+    "scale": 2.6618594390340147,
+    "oracle_r": 2.9999923207490644,
+    "component_variances": [
+      7.089,
+      7.067,
+      7.092
+    ]
+  },
+  "other_K1": {
+    "scale": 2.8110058066435153,
+    "oracle_r": 1.0,
+    "component_variances": [
+      7.843
+    ]
+  },
+  "other_K2": {
+    "scale": 2.7687056924216455,
+    "oracle_r": 1.9998395281495431,
+    "component_variances": [
+      7.609,
+      7.746
+    ]
+  },
+  "other_K3": {
+    "scale": 2.3163481802679606,
+    "oracle_r": 2.9994388995920174,
+    "component_variances": [
+      5.326,
+      5.422,
+      5.507
+    ]
+  }
+}

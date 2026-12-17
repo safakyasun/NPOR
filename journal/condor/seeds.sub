@@ -1,0 +1,11 @@
+executable            = run_seed.sh
+arguments             = $(SEED)
+output                = $ENV(HOME)/condor/seed_out.$(SEED).$(ClusterId)
+error                 = $ENV(HOME)/condor/seed_err.$(SEED).$(ClusterId)
+log                   = $ENV(HOME)/condor/seed_log.$(ClusterId)
+request_cpus          = 2
+request_memory        = 6GB
+request_disk          = 8GB
++JobFlavour           = "workday"
+MY.SendCredential     = True
+queue SEED in (1, 2, 3)

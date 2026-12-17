@@ -1,0 +1,7 @@
+name,hidden,geometry,depth,heads,steps,neighbors,temperature,h_theta,architecture_validation_log_loss,dropout_mean_probability_shift,dropout_p95_probability_shift,effective_parameter_count,screen_score_lower_is_better,selected_branches,locked_test_used
+global_two_head,24,48,2,2,2,8,3.0,standard,0.2926648259162903,0.02711956948041916,0.14740724861621857,8453,0.30796442209556935,H;A^1 H;A^2 H;G H;H-G H,False
+balanced_two_head,24,48,2,2,3,6,2.0,deep,0.2996232211589813,0.02790822647511959,0.15225188434123993,8910,0.3152771768719587,H;A^1 H;A^2 H;A^3 H;G H;H-G H,False
+deep_balanced,24,64,3,2,3,8,2.5,deep,0.2971493601799011,0.028312748298048973,0.14743852615356445,16126,0.3155992613076285,H;A^1 H;A^2 H;A^3 H;G H;H-G H,False
+reference,24,48,1,1,3,6,2.0,standard,0.30563515424728394,0.029554184526205063,0.15105986595153809,5382,0.31933568956549496,H;A^1 H;A^2 H;A^3 H;G H;H-G H,False
+wide_local,32,64,2,1,4,6,1.5,tapered,0.3044239282608032,0.02832215093076229,0.14684312045574188,12967,0.3218557379220357,H;A^1 H;A^2 H;A^3 H;A^4 H;G H;H-G H,False
+compact_local,16,32,1,1,2,4,1.5,shallow,0.31220585107803345,0.029553184285759926,0.15848182141780853,2773,0.3232781809258083,H;A^1 H;A^2 H;G H;H-G H,False

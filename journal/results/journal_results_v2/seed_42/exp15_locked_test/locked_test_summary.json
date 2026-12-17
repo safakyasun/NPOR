@@ -1,0 +1,29 @@
+{
+  "test_jets": 50115,
+  "test_b": 25215,
+  "test_light": 24900,
+  "test_events": 42946,
+  "knn_cv_k": 512,
+  "knn_cv_k_by_log_loss": 256,
+  "lambda_pi": {
+    "main": 0.0,
+    "secondary": 0.1
+  },
+  "logistic_fit_jets": 25294,
+  "seconds": {
+    "test_encoding": 72.8,
+    "test_encoding_per_1000_jets": 1.45,
+    "spectral_stage_main": 6.31,
+    "spectral_stage_secondary": 6.31,
+    "knn_cv_on_landmarks": 6.71,
+    "total": 796.6
+  },
+  "hardware": {
+    "cpu_model": "Intel(R) Xeon(R) Silver 4216 CPU @ 2.10GHz",
+    "logical_cpus_visible": 2,
+    "omp_num_threads": "2",
+    "host": "b9p20p9815.cern.ch",
+    "python": "3.13.11",
+    "numpy": "2.4.4"
+  }
+}

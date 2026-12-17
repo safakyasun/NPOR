@@ -16,7 +16,7 @@
   "engines/dg_npor/run_multiscale_geometry_scan.py": "da4d90d3cd9d6e4d86a585c1746bcea68ec97f6bb8aa9ab27f13aef99b5785b5",
   "engines/dg_npor/run_por_improvement_scan.py": "499188496f60cbedab8bdaf6bf5b416a01f567dd8977c61753704f74ea8ac42d",
   "engines/dg_npor/run_self_configuring_nn.py": "469fcb7f9898b0a42da7218fb64a6a037cb5a5918bf3c7ab55d2fdb05eefe7b7",
-  "engines/dg_npor/run_self_configuring_nn_scan.py": "923169d708e430d05295d16ce68c5a851b28e5e16a1fc58d1a53fc38ee6997b5",
+  "engines/dg_npor/run_self_configuring_nn_scan.py": "b58d65ef8edd7038ed68aa52688dc7a4fad64b1b03b159967ca415b485abf5d7",
   "engines/dg_npor/run_structured_track_scan.py": "11b339ec5ff9bb81af4e556e1bbeed7ee9b98f909d3cdc5dbd0cbe54235e36b0",
   "engines/dg_npor/score_locked_test.py": "7e2ec7f1b1f928bbc631a7070833e12e0d62b8b86da69a8261c7db51d390937b",
   "engines/dg_npor/score_multiscale_locked_test.py": "af6dd6c84edc2c5536b52f69ecc5f4520ad2fc7dd61f1d1687682f2d14d2cfbc",

@@ -1,0 +1,18 @@
+{
+  "graph": "sparse self-tuning symmetric kNN in learned h_theta geometry",
+  "landmark_rows": 6000,
+  "n_neighbors": 32,
+  "scale_neighbor": 16,
+  "affinity_nonzeros": 275090,
+  "degree_min": 5.617768530412064,
+  "degree_median": 18.346608798081146,
+  "degree_max": 43.06555485583309,
+  "global_class_prior_light_b": [
+    0.5,
+    0.5
+  ],
+  "predictive_information": "J=KL(P(Y|x)||P(Y))",
+  "potential": "V_PI=B_pi-J",
+  "operator": "H=L_sym+lambda_pi*V_PI",
+  "lambda_pi": 0.1
+}

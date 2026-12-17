@@ -1,0 +1,27 @@
+{
+  "parallel_connection": "off-diagonal M_ij cross-orbital terms",
+  "operators": [
+    {
+      "class_index": 0,
+      "matrix_dimension": 2,
+      "rank_parameter": 2,
+      "off_diagonal_frobenius_norm": 0.19980619884448625,
+      "off_diagonal_fraction": 0.2254973993454673,
+      "minimum_eigenvalue": 0.002486927386614754
+    },
+    {
+      "class_index": 1,
+      "matrix_dimension": 2,
+      "rank_parameter": 2,
+      "off_diagonal_frobenius_norm": 0.19980619884448605,
+      "off_diagonal_fraction": 0.19901040944441717,
+      "minimum_eigenvalue": 0.11393473968715354
+    }
+  ],
+  "sum_operator_identity_max_abs_error": 3.3306690738754696e-16,
+  "optimizer_success": true,
+  "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "optimizer_iterations": 42,
+  "optimizer_gradient_norm": 0.0001962257791005459,
+  "measurement_train_objective": 0.3042449528487114
+}

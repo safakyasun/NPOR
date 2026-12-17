@@ -1,0 +1,33 @@
+{
+  "dataset": "ATLAS JetSet ttbar 13.6 TeV paper-ttbar: b=1 versus light=0",
+  "rows_used": 500000,
+  "unique_events_used": 427999,
+  "selected_architecture": {
+    "name": "global_two_head",
+    "hidden": 24,
+    "geometry": 48,
+    "depth": 2,
+    "heads": 2,
+    "steps": 2,
+    "neighbors": 8,
+    "temperature": 3.0,
+    "h_theta": "standard"
+  },
+  "selected_branches": [
+    "H",
+    "A^1 H",
+    "A^2 H",
+    "G H",
+    "H-G H"
+  ],
+  "official_file": {
+    "tier": "small",
+    "file_name": "mc-flavtag-ttbar-small.h5",
+    "size_bytes": 3055139850,
+    "adler32": "8d7e9098",
+    "verified_against_cern_record_93940": true
+  },
+  "source_tree_sha256": "b238cb40c939d9dfdc693f529936c1e9ea89e31598653611b91bfaa890e8a40a",
+  "python": "3.13.11",
+  "locked_test_scored": false
+}

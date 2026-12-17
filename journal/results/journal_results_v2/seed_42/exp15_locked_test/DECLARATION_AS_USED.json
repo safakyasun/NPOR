@@ -1,0 +1,132 @@
+{
+  "declaration_file": "/eos/home-s/syasun/npor/npor_journal/LOCKED_TEST_DECLARATION.json",
+  "declaration_sha256": "3fb313ebaa5126d93c81edef3fc096afe4dfaf0005a1190086e6655dbedb0d47",
+  "script_sha256": "b6c58d8d75208f4bf87e922a166eb8c1e9bea10f0008b68c56975825573ab715",
+  "model_dir": "/eos/home-s/syasun/npor/runs_v2/seed_42",
+  "recorded_before_test_was_read": "2026-12-10 13:04:24 CET",
+  "main_lambda_pi": 0.0,
+  "secondary_lambda_pi": 0.1,
+  "repository_scorer_already_run_on_this_model": true,
+  "events_shared_with_test_role": {
+    "base": 0,
+    "operator_validation": 0,
+    "dimension_gate": 0,
+    "derivative_gate": 0,
+    "wp_validation": 0,
+    "encoder_train": 0,
+    "encoder_early_stop": 0,
+    "architecture_validation": 0
+  },
+  "declaration": {
+    "title": "NPOR journal paper: locked test, b against light jets",
+    "declared_on": "2026-12-10",
+    "statement": "Every setting below was fixed on development data before this scoring run. No setting was chosen by looking at the independent_test jets. The run is made once; every number it produces is reported, whatever its value.",
+    "reference_model": "runs_v2/seed_42 (encoder selected on operator_validation; selection_role_fix_v1)",
+    "test_role": "independent_test",
+    "npor": {
+      "landmarks": "the 6000 landmarks stored in the frozen model (core.base)",
+      "graph_k": 32,
+      "k_max": 64,
+      "graph_seed": 0,
+      "main_lambda_pi": 0.0,
+      "secondary_lambda_pi": "model",
+      "readout": "spectral formula on the round(r_PF) leading orbitals, coefficients fitted on the landmarks",
+      "also_reported": [
+        "leading orbital alone",
+        "spectral formula on all usable orbitals (cost of the truncation)",
+        "local class field"
+      ],
+      "probability": "sigmoid(score)"
+    },
+    "baselines": {
+      "knn_fixed_k_on_landmarks": [
+        32,
+        128
+      ],
+      "knn_cv": {
+        "reference": "landmarks",
+        "grid": [
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512
+        ],
+        "folds": 5,
+        "criterion": "AUC",
+        "seed": 0
+      },
+      "logistic": {
+        "fit_role": "derivative_gate",
+        "standardised": true,
+        "max_iter": 5000
+      },
+      "atlas_reference": [
+        "GN2v01_paper_Db",
+        "DL1dv01_paper_Db"
+      ]
+    },
+    "metrics": {
+      "auc": true,
+      "light_rejection_at_b_efficiency": [
+        0.6,
+        0.7,
+        0.77,
+        0.85
+      ],
+      "calibration": [
+        "log_loss",
+        "brier",
+        "ece_10_equal_population_bins"
+      ],
+      "paired_bootstrap": {
+        "resampled_unit": "event",
+        "replicates": 1000,
+        "seed": 0,
+        "pairs": [
+          [
+            "npor_main_formula",
+            "logistic_geometry"
+          ],
+          [
+            "npor_main_formula",
+            "knn_cv"
+          ],
+          [
+            "npor_main_formula",
+            "knn_landmarks_k32"
+          ],
+          [
+            "npor_main_formula",
+            "npor_secondary_formula"
+          ],
+          [
+            "npor_main_all_orbitals",
+            "npor_main_formula"
+          ]
+        ]
+      }
+    },
+    "interpretation": {
+      "truth_correlations": "Spearman, b jets and light jets separately",
+      "scores": [
+        "npor_main_orbital",
+        "npor_main_formula",
+        "logistic_geometry",
+        "knn_cv",
+        "top3_abs_sd0",
+        "GN2v01",
+        "DL1dv01"
+      ],
+      "per_jet_file": "scores and the three leading orbitals of the main setting, for the distribution figure"
+    },
+    "timing": [
+      "test encoding",
+      "spectral stage",
+      "kNN cross-validation",
+      "CPU model"
+    ]
+  }
+}

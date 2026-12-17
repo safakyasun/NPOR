@@ -1,0 +1,58 @@
+{
+  "rule_selected_K": 3,
+  "rule_selected_orbitals_one_based": [
+    1,
+    2,
+    3
+  ],
+  "orbital_bank": 64,
+  "stable_prefix": 64,
+  "extension_check_max_abs_difference": 0.0,
+  "landmark_field": {
+    "bank_captures_fraction_of_total_field": 0.9810459016492136,
+    "K_at_kappa_absolute": {
+      "0.9": 2,
+      "0.95": 4,
+      "0.97": 6
+    },
+    "field_order_top10_one_based": [
+      2,
+      1,
+      4,
+      3,
+      6,
+      15,
+      32,
+      9,
+      24,
+      13
+    ]
+  },
+  "bootstrap_replicates": 300,
+  "optimum": {
+    "eigen/formula": {
+      "best_K_by_auc": 56,
+      "best_auc": 0.9487801103019193,
+      "K_opt_one_standard_error": 50,
+      "K_opt_95pct_interval_contains_best": 24
+    },
+    "eigen/logistic": {
+      "best_K_by_auc": 52,
+      "best_auc": 0.9492595664629755,
+      "K_opt_one_standard_error": 50,
+      "K_opt_95pct_interval_contains_best": 10
+    },
+    "field/formula": {
+      "best_K_by_auc": 45,
+      "best_auc": 0.9485957742779065,
+      "K_opt_one_standard_error": 44,
+      "K_opt_95pct_interval_contains_best": 13
+    },
+    "field/logistic": {
+      "best_K_by_auc": 16,
+      "best_auc": 0.9489519942090083,
+      "K_opt_one_standard_error": 16,
+      "K_opt_95pct_interval_contains_best": 16
+    }
+  }
+}

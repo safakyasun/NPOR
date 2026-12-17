@@ -1,0 +1,11 @@
+executable            = run_exp14.sh
+arguments             = $(SEED)
+output                = $ENV(HOME)/condor/e14_out.$(SEED).$(ClusterId)
+error                 = $ENV(HOME)/condor/e14_err.$(SEED).$(ClusterId)
+log                   = $ENV(HOME)/condor/e14_log.$(ClusterId)
+request_cpus          = 2
+request_memory        = 6GB
+request_disk          = 8GB
++JobFlavour           = "longlunch"
+MY.SendCredential     = True
+queue SEED in (42, 1, 2, 3, 4, 5, 6, 7, 8, 9)

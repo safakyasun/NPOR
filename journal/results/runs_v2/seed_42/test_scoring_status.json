@@ -1,0 +1,6 @@
+{
+  "scored": false,
+  "reason": "self-configuring architecture frozen; run score_self_configuring_locked_test.py once",
+  "locked_test_track_tensor_read_during_scan": false,
+  "test_truth_or_tagger_audit_used_for_selection": false
+}

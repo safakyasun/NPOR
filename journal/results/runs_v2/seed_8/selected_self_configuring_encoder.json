@@ -1,0 +1,89 @@
+{
+  "role": "training_only_physics_constrained_self_configuring_geometry",
+  "legal_branch_library": [
+    "H",
+    "A^1 H",
+    "A^2 H",
+    "G H",
+    "H-G H"
+  ],
+  "selected_branches": [
+    "H",
+    "A^1 H",
+    "A^2 H",
+    "G H",
+    "H-G H"
+  ],
+  "soft_branch_gates": {
+    "H": 1.0,
+    "A^1 H": 0.8952252268791199,
+    "A^2 H": 0.8651549220085144,
+    "G H": 0.8765885233879089,
+    "H-G H": 0.9832521677017212
+  },
+  "hard_branch_gates": {
+    "H": 1,
+    "A^1 H": 1,
+    "A^2 H": 1,
+    "G H": 1,
+    "H-G H": 1
+  },
+  "gate_rule": "hard-concrete-style deterministic median gates; H is mandatory",
+  "gate_l0_penalty": 0.0002,
+  "gate_threshold": 0.5,
+  "hidden_dimension": 16,
+  "geometry_dimension": 32,
+  "geometry_depth": 1,
+  "attention_heads": 1,
+  "sequential_steps": 2,
+  "graph_neighbors": 4,
+  "parallel_temperature": 1.5,
+  "parallel_floor": 0.02,
+  "parameter_count_stored": 2773,
+  "parameter_count_effective_after_branch_pruning": 2773,
+  "encoder_training_rows": 16374,
+  "encoder_validation_rows": 2963,
+  "best_epoch": 14,
+  "soft_validation_log_loss": 0.2592098116874695,
+  "hard_validation_log_loss": 0.2593025863170624,
+  "validation_auc_audit_only": 0.9549827286067136,
+  "physics_constraints": {
+    "permutation_invariant_pooling": true,
+    "positive_row_normalized_fixed_affinities": true,
+    "original_H_residual_mandatory": true,
+    "padded_track_mask_respected": true
+  },
+  "auxiliary_probability_used_in_final_prediction": false,
+  "auxiliary_probability_fusion": false,
+  "truth_track_fields_used": false,
+  "GN2_or_DL1_scores_used": false,
+  "GN2v01_vertexIndex_used": false,
+  "scaler": {
+    "fit_scope": "encoder-training events only",
+    "track_fields": [
+      "d0",
+      "z0SinTheta",
+      "dphi",
+      "deta",
+      "qOverP",
+      "lifetimeSignedD0Significance",
+      "lifetimeSignedZ0SinThetaSignificance",
+      "phiUncertainty",
+      "thetaUncertainty",
+      "qOverPUncertainty",
+      "numberOfPixelHits",
+      "numberOfSCTHits",
+      "numberOfInnermostPixelLayerHits",
+      "numberOfNextToInnermostPixelLayerHits",
+      "numberOfInnermostPixelLayerSharedHits",
+      "numberOfInnermostPixelLayerSplitHits",
+      "numberOfPixelSharedHits",
+      "numberOfPixelSplitHits",
+      "numberOfSCTSharedHits"
+    ],
+    "track_dimension": 19,
+    "jet_context_dimension": 4,
+    "transform": "physics maps followed by median/(q90-q10) scaling",
+    "clip": 10.0
+  }
+}

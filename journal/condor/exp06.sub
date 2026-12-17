@@ -1,0 +1,9 @@
+executable            = run_exp06.sh
+output                = $ENV(HOME)/condor/exp06_out.$(ClusterId)
+error                 = $ENV(HOME)/condor/exp06_err.$(ClusterId)
+log                   = $ENV(HOME)/condor/exp06_log.$(ClusterId)
+request_cpus          = 2
+request_memory        = 6GB
++JobFlavour           = "workday"
+MY.SendCredential     = True
+queue

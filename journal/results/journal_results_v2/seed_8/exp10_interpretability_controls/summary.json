@@ -1,0 +1,35 @@
+{
+  "eval_jets": 24858,
+  "auc": {
+    "npor_orbital1": 0.9310649181042365,
+    "npor_orbital2": 0.9429366667963079,
+    "npor_formula_K2": 0.942843145287021,
+    "logistic_geometry": 0.9536362408296875,
+    "knn_landmarks_k128": 0.9466758343682606,
+    "top3_abs_sd0": 0.8589315197018041,
+    "GN2v01": 0.9747978078822338,
+    "DL1dv01": 0.9684938354132262
+  },
+  "scores": [
+    "npor_orbital1",
+    "npor_orbital2",
+    "npor_formula_K2",
+    "logistic_geometry",
+    "knn_landmarks_k128",
+    "top3_abs_sd0",
+    "GN2v01",
+    "DL1dv01"
+  ],
+  "lambda_model": 0.1,
+  "raw_origin_label_counts": {
+    "0": 38099,
+    "1": 188,
+    "2": 97847,
+    "3": 21233,
+    "4": 32408,
+    "5": 516,
+    "6": 102,
+    "7": 4735
+  },
+  "seconds": 143.1
+}

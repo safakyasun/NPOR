@@ -1,0 +1,15 @@
+{
+  "eval_jets": 25133,
+  "lambda_pi": 0.1,
+  "cv_landmarks": {
+    "k_auc": 256,
+    "k_log_loss": 256,
+    "seconds": 6.135900020599365
+  },
+  "cv_fit_split": {
+    "k_auc": 512,
+    "k_log_loss": 256,
+    "seconds": 47.51932668685913
+  },
+  "seconds": 186.5
+}

@@ -1,0 +1,10 @@
+executable            = run_exp15.sh
+output                = $ENV(HOME)/condor/e15_out.$(ClusterId)
+error                 = $ENV(HOME)/condor/e15_err.$(ClusterId)
+log                   = $ENV(HOME)/condor/e15_log.$(ClusterId)
+request_cpus          = 2
+request_memory        = 6GB
+request_disk          = 8GB
++JobFlavour           = "workday"
+MY.SendCredential     = True
+queue

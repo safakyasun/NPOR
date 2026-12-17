@@ -1,0 +1,10 @@
+{
+  "observable_baseline_columns": [
+    "max_abs_d0_significance",
+    "mean_top3_abs_d0_significance",
+    "max_abs_z0_significance",
+    "track_angular_rms",
+    "mean_abs_deta",
+    "mean_abs_dphi"
+  ]
+}

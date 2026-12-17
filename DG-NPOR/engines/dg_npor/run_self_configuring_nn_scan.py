@@ -378,7 +378,6 @@ def main(argv=None):
                 ("base", base),
                 ("operator", operator),
                 ("derivative", derivative_gate),
-                ("wp_validation", wp_validation),
             ):
                 result = encoder.encode_source(source, indices, batch_size=args.read_batch_size)
                 encoded[name] = result["geometry"]
@@ -410,9 +409,11 @@ def main(argv=None):
                 X_reference_train=encoded["base"],
                 X_reference_dimension=encoded["derivative"],
             )
-            probability = model.predict_proba(encoded["wp_validation"])[:, 1]
+            # selection_role_fix_v1: compare finalists on operator-validation
+            # jets, never on the WP-validation jets used for reporting.
+            probability = model.predict_proba(encoded["operator"])[:, 1]
             working_point = background_rejection_at_signal_efficiency(
-                y[wp_validation], probability, 0.70
+                y[operator], probability, 0.70
             )
             eligible = bool(model.criterion_reached_ and model.measurement_.optimization_result_.success)
             row = {
@@ -476,7 +477,8 @@ def main(argv=None):
     save_json(
         output / "selected_development_model.json",
         {
-            "selection_rule": "max lower-68 Rlight@70; within 1% choose fewer effective encoder parameters",
+            "selection_rule": "max lower-68 Rlight@70 on operator-validation jets; within 1% choose fewer effective encoder parameters",
+            "selection_jets": "operator_validation (WP-validation not used for selection)",
             "selected_architecture": config,
             "selected_encoder": encoder.summary(),
             "working_point": selected["working_point"],

@@ -1,0 +1,25 @@
+{
+  "origin_label_mapping": {
+    "0": "pileup",
+    "1": "fake",
+    "2": "primary",
+    "3": "fromB",
+    "4": "fromBC",
+    "5": "fromC",
+    "6": "fromTau",
+    "7": "otherSecondary"
+  },
+  "raw_origin_label_counts": {
+    "0": 38159,
+    "1": 199,
+    "2": 98544,
+    "3": 21746,
+    "4": 33132,
+    "5": 466,
+    "6": 75,
+    "7": 4916
+  },
+  "jets": 25114,
+  "b_jets": 12568,
+  "light_jets": 12546
+}

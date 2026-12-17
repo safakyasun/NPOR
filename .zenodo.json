@@ -1,0 +1,31 @@
+{
+  "title": "NPOR: neural predictive orbital representation",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>NPOR is a jet flavour tagger whose score is an explicit sum over a few graph spectral coordinates (orbitals) of a learned track geometry. It projects the estimated log-likelihood ratio of b and light jets onto the eigenvectors of a graph operator on landmark jets, measures how many orbitals the decision needs, and reports which physical quantities they follow.</p><p>This release contains the code, the experiment scripts and the result tables of the article <i>NPOR: a jet flavour tagger that explains its decision in graph spectral coordinates</i> (submitted to Computer Physics Communications). The input data are the ATLAS JetSet open data (CERN Open Data record 93940).</p>",
+  "creators": [
+    {
+      "name": "Yasun, Şafak",
+      "affiliation": "Istanbul Arel University",
+      "orcid": "0009-0000-3075-8419"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "jet flavour tagging",
+    "b-tagging",
+    "interpretable machine learning",
+    "spectral graph methods",
+    "graph Laplacian",
+    "likelihood ratio",
+    "ATLAS open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.7483/OPENDATA.ATLAS.QG8W.TO8P",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

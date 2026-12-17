@@ -1,0 +1,3 @@
+orbital,eigenvalue,block_id,dJ_dgate_squared_mean,normalized_derivative_weight,derivative_importance_rank,bootstrap_inclusion_frequency,selected
+1,0.025113118776887072,0,0.013447425002914877,0.4999999999999999,2,1.0,True
+2,0.046496031912458005,1,0.013447425002914884,0.5000000000000001,1,1.0,True

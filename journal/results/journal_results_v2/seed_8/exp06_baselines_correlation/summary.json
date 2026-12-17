@@ -1,0 +1,15 @@
+{
+  "landmarks": 6000,
+  "eval_jets": 24858,
+  "bootstrap_replicates": 300,
+  "spearman_orbital2_vs_logistic": {
+    "all": 0.9452611736031536,
+    "b_jets": 0.904690940459637,
+    "light_jets": 0.7576845315717021
+  },
+  "spearman_formulaK2_vs_knn_field": {
+    "all": 0.9279841132816856,
+    "b_jets": 0.8348941450341466,
+    "light_jets": 0.6975754664954325
+  }
+}

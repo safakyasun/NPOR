@@ -1,0 +1,71 @@
+{
+  "protocol": "ATLAS-public-eventNumber-mod10: base=0..5 operator=6..7 dimension=8 test=9",
+  "split_uses_labels": false,
+  "roles": {
+    "base": {
+      "rows": 300288,
+      "unique_events": 257075,
+      "class_counts": {
+        "0": 150138,
+        "1": 150150
+      },
+      "source_index_sha256": "1a16e5dc0ec90faf7530b747c84c1b4dc93c41503cfde5d37fd73c02b479676f"
+    },
+    "operator_validation": {
+      "rows": 99971,
+      "unique_events": 85553,
+      "class_counts": {
+        "0": 50052,
+        "1": 49919
+      },
+      "source_index_sha256": "458d3cc0c8ddb45ba601a7a950cbf983a0f91bf9ae0436e8d030854c2b97d1fa"
+    },
+    "dimension_gate": {
+      "rows": 49777,
+      "unique_events": 42671,
+      "class_counts": {
+        "0": 24823,
+        "1": 24954
+      },
+      "source_index_sha256": "f758e957c335918aa8cd0566560ba72960a158a8f9ea329e54224b49edb2fa9b"
+    },
+    "independent_test": {
+      "rows": 49964,
+      "unique_events": 42695,
+      "class_counts": {
+        "0": 24987,
+        "1": 24977
+      },
+      "source_index_sha256": "e73c785984459f3f7c30ac5ba7bd22c1394d7c663831b6780e2e9dd5f03fe1cc"
+    }
+  },
+  "cross_role_source_intersections": {
+    "base__operator_validation": {
+      "source_rows": 0,
+      "event_numbers": 0
+    },
+    "base__dimension_gate": {
+      "source_rows": 0,
+      "event_numbers": 0
+    },
+    "base__independent_test": {
+      "source_rows": 0,
+      "event_numbers": 0
+    },
+    "operator_validation__dimension_gate": {
+      "source_rows": 0,
+      "event_numbers": 0
+    },
+    "operator_validation__independent_test": {
+      "source_rows": 0,
+      "event_numbers": 0
+    },
+    "dimension_gate__independent_test": {
+      "source_rows": 0,
+      "event_numbers": 0
+    }
+  },
+  "source_row_leakage_detected": false,
+  "event_leakage_detected": false,
+  "test_labels_used_for_selection": false
+}
