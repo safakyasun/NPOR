@@ -3,6 +3,15 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "NPOR: neural predictive orbital representation"
 version: 1.0.0
+date-released: 2026-12-17
+doi: 10.5281/zenodo.25332142
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25332142
+    description: All versions of NPOR
+  - type: doi
+    value: 10.5281/zenodo.25332143
+    description: Version 1.0.0, used in the journal article
 authors:
   - family-names: Yasun
     given-names: Şafak

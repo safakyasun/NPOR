@@ -1,5 +1,7 @@
 # NPOR
 
+[![DOI](https://zenodo.org/badge/1363801028.svg)](https://doi.org/10.5281/zenodo.25332142)
+
 Neural predictive orbital representation (NPOR) for **b-jet versus light-jet classification** using ATLAS JetSet simulation data. The repository was called DG-NPOR until December 2026; the code directory keeps that name.
 
 **Journal article.** The experiments, result tables and scripts behind the numbers and figures of *NPOR: a jet flavour tagger that explains its decision in graph spectral coordinates* (submitted to Computer Physics Communications) are in [`journal/`](journal/README.md).
@@ -118,4 +120,4 @@ NPOR is released under the [MIT License](LICENSE).
 
 ## Citation
 
-If you use NPOR, please cite the software through its Zenodo record and the journal article. The metadata are in [`CITATION.cff`](CITATION.cff); GitHub shows them under "Cite this repository".
+If you use NPOR, please cite the software through its Zenodo record and the journal article. All versions: [10.5281/zenodo.25332142](https://doi.org/10.5281/zenodo.25332142). Version 1.0.0, used in the journal article: [10.5281/zenodo.25332143](https://doi.org/10.5281/zenodo.25332143). The metadata are in [`CITATION.cff`](CITATION.cff); GitHub shows them under "Cite this repository".
